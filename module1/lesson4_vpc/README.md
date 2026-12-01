@@ -13,15 +13,15 @@
 | ------------------------------------------------------- | ------------------------------------------------------------------------------- | ----- |
 | Bahga section 2.6                                       | —                                                                               | Yes   |
 | `RFC_1918_Explanation.md`                               | —                                                                               | Yes   |
-| Maarek SAA Section 27                                   | `screenshots/Maarek_Section27_quiz.jpg`                                         | Yes   |
+| Maarek SAA Section 27                                   | [screenshots/Maarek_Section27_quiz.jpg](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/screenshots/Maarek_Section27_quiz.jpg)                                         | Yes   |
 | Subnet Mask - Explained video                           | —                                                                               | Yes   |
 | Professor Messer Network+ 1.6 and 1.7                   | —                                                                               | Yes   |
-| Network architecture                                    | `network_architecture_JohnWalker.txt`                                           | Yes   |
-| Class EC2 lab in my VPC: port 80, one per public subnet | `screenshots/public_subnet_a.jpg`, `public_subnet_b.jpg`, `public_subnet_c.jpg` | Yes   |
+| Network architecture                                    | [network_architecture_JohnWalker.txt](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/network_architecture_JohnWalker.txt)                                           | Yes   |
+| Class EC2 lab in my VPC: port 80, one per public subnet | [screenshots/public_subnet_a.jpg](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/screenshots/public_subnet_a.jpg)`, [screenshots/public_subnet_b.jpg](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/screenshots/public_subnet_b.jpg) , [screenshots/public_subnet_c.jpg](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/screenshots/public_subnet_c.jpg)  | Yes   |
 | EC2 instance table (Section 5.4)                        | in this README                                                                  | Yes   |
 | Notes: how I put each EC2 in a different subnet         | `lesson4_notes.md`                                                              | Yes   |
-| Cisco Binary Game                                       | `screenshots/binary_game_high_score.jpg`                                        | Yes   |
-| Subnetting practice (20 questions)                      | `subnetting_practice_JohnWalker.txt`                                            | Yes   |
+| Cisco Binary Game                                       | [screenshots/binary_game_high_score.jpg](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/screenshots/binary_game_high_score.jpg)                                        | Yes   |
+| Subnetting practice (20 questions)                      | [subnetting_practice_JohnWalker.txt](https://github.com/jwalker54-tech/seir-foundations-homework-/blob/main/module1/lesson4_vpc/subnetting_practice_JohnWalker.txt)                                            | Yes   |
 
 - **My binary game high score:** 11800
 - **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** questions 18-20 were involved, didnt get through them.
