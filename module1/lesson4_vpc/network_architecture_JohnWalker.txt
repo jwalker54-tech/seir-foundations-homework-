@@ -1,0 +1,27 @@
+NETWORK ARCHITECTURE — John Walker
+Designed for region: us-east-1
+Availability Zones:  us-east-1a, us-east-1b, us-east-1c
+
+VPC
+  Name:        balerica-vpc
+  CIDR:        10.178.0.0/16
+
+Public Subnet
+A: 10.178.1.0/24
+B: 10.178.2.0/24
+C: 10.178.3.0/24
+
+
+Private Subnet 1
+A: 10.178.11.0/24
+B: 10.178.12.0/24
+C: 10.178.13.0/24
+
+Private Subnet 2
+A: 10.178.21.0/24
+B: 10.178.22.0/24
+C: 10.178.23.0/24
+
+
+WHY I DESIGNED IT THIS WAY
+I designed it this way to plan out what I wanted the network to look like and so it would follow some basic logic that would be easily recognizable by glance. Everything sits on the /16 network, and the regions (A, B, C) is in a way where the last digit in the subnet is the same (3rd octet). The /16 means the first 2 octets are the network and /24 means the first 3 are the network. All are considered class A addresses which are reserved for private usage. 
